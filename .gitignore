@@ -1,0 +1,11 @@
+# Ignore all .txt files
+*.txt
+logs/*
+
+# Ignore Python bytecode files and __pycache__ directories
+*.py[cod]
+__pycache__/
+
+# ignore trainded models and haarcascade files
+outputs/
+haarcascades/
